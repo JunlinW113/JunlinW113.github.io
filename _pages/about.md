@@ -25,7 +25,7 @@ I currently conduct AI infrastructure R&D at JD.com, primarily focusing on [elas
 
 # Awards & Honors
 
-- **[2026年“CCF博士学位论文激励计划”]
+- **[2026年“CCF博士学位论文激励计划”](https://www.ccf.org.cn/Awards/Awards/2026-12-17/958439.shtml)
 
 - **[Finalist for the 2025 ACM Gordon Bell Prize for Climate Modelling](https://dl.acm.org/doi/proceedings/10.1145/3712285?tocHeading=heading2#heading2)**
 
